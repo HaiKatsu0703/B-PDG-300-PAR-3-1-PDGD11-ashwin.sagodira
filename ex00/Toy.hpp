@@ -27,10 +27,13 @@ class Toy {
         std::string getAscii();
         int getType();
         void setType(std::string type);
+        Toy &operator=(const Toy &rhs);
     private:
         std::string _name;
         Picture _pic;
         ToyType _type;
 };
+
+std::ostream &operator<<(std::ostream &s, Toy &droid);
 
 #endif

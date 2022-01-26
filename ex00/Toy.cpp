@@ -47,3 +47,16 @@ int Toy::getType()
 {
     return _type;
 }
+
+Toy &Toy::operator=(const Toy &rhs)
+{
+    this->_name = rhs._name;
+    this->_pic = rhs._pic;
+    this->_type = rhs._type;
+    return *this;
+}
+
+std::ostream &operator<<(std::ostream &s, Toy &toy)
+{
+    return s;
+}

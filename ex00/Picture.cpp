@@ -44,3 +44,9 @@ std::string Picture::getData()
 {
     return this->data;
 }
+
+Picture &Picture::operator=(const Picture &rhs)
+{
+    this->data = rhs.data;
+    return *this;
+}
