@@ -17,7 +17,6 @@ class Picture {
         bool getPictureFromFile (const std::string &file);
         std::string getData();
         Picture (const std::string &file);
-        Picture &operator=(const Picture &rhs);
     private:
         std::string data;
 };
