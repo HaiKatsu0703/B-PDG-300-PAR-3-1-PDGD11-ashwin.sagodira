@@ -23,7 +23,7 @@ Toy::~Toy()
 {
 }
 
-std::string Toy::getName()
+std::string Toy::getName() const
 {
     return this->_name;
 }
@@ -39,11 +39,11 @@ bool Toy::setAscii(std::string &ascii)
         return false;
     return true;
 }
-std::string Toy::getAscii()
+std::string Toy::getAscii() const
 {
     return this->_pic.getData();
 }
-int Toy::getType()
+int Toy::getType() const
 {
     return _type;
 }

@@ -21,11 +21,11 @@ class Toy {
         Toy();
         Toy(ToyType type, std::string name, std::string pic);
         ~Toy();
-        std::string getName();
+        std::string getName() const;
         void setName(std::string name);
         bool setAscii(std::string &ascii);
-        std::string getAscii();
-        int getType();
+        std::string getAscii() const;
+        int getType() const;
         void setType(std::string type);
         Toy &operator=(const Toy &rhs);
     private:
