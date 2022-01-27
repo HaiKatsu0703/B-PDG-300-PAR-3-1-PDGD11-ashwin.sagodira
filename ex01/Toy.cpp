@@ -56,7 +56,7 @@ Toy &Toy::operator=(const Toy &rhs)
     return *this;
 }
 
-std::ostream &operator<<(std::ostream &s, Toy &toy)
-{
-    return s;
-}
+//std::ostream &operator<<(std::ostream &s, Toy &toy)
+//{
+//    return s;
+//}

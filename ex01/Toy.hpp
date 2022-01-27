@@ -34,6 +34,6 @@ class Toy {
         ToyType _type;
 };
 
-std::ostream &operator<<(std::ostream &s, Toy &droid);
+//std::ostream &operator<<(std::ostream &s, Toy &droid);
 
 #endif
