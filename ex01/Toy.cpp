@@ -11,7 +11,9 @@ Toy::Toy()
 {
     this->setName("toy");
     this->_type = BASIC_TOY;
+    this->_pic = Picture();
 }
+
 Toy::Toy(ToyType type, std::string name, std::string pic)
 {
     this->_type = type;
@@ -33,7 +35,7 @@ void Toy::setName(std::string name)
     this->_name = name;
 }
 
-bool Toy::setAscii(const std::string &ascii)
+bool Toy::setAscii(std::string &ascii)
 {
     if (!(this->_pic.getPictureFromFile(ascii)))
         return false;
