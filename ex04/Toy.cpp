@@ -57,7 +57,7 @@ Toy &Toy::operator=(const Toy &rhs)
     return *this;
 }
 
-void Toy::speak(const std::string text) const
+void Toy::speak(const std::string text)
 {
     std::cout << this->_name << " " << '"' << text << '"' << std::endl;
 }

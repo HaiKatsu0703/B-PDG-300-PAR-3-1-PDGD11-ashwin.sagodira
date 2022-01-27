@@ -15,7 +15,7 @@ class Buzz : public Toy
     public:
         Buzz(std::string name, const std::string &ascii = "buzz.txt");
         ~Buzz();
-        void speak(const std::string text) const;
+        void speak(const std::string text);
     protected:
     private:
     Toy *_toy;

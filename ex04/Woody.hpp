@@ -15,7 +15,7 @@ class Woody : public Toy
     public:
         Woody(std::string name, const std::string &ascii = "woody.txt");
         ~Woody();
-        void speak(const std::string text) const;
+        void speak(const std::string text);
 
     protected:
     private:
