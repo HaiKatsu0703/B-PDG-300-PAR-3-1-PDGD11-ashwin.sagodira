@@ -23,7 +23,7 @@ Woody::~Woody()
 {
 }
 
-void Woody::speak(const std::string text) const
+void Woody::speak(const std::string text)
 {
-    this->_toy->speak(text);
+    std::cout << "WOODY" << ": " << this->getName() << '"' << text << '"' << std::endl;
 }

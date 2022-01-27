@@ -22,7 +22,7 @@ Buzz::~Buzz()
 {
 }
 
-void Buzz::speak(const std::string text) const
+void Buzz::speak(const std::string text)
 {
-    this->_toy->speak(text);
+    std::cout << "BUZZ" << ": " << this->getName() << '"' << text << '"' << std::endl;
 }

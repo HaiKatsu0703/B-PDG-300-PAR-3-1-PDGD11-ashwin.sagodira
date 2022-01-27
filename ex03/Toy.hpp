@@ -28,7 +28,7 @@ class Toy {
         std::string getAscii() const;
         void setName(const std::string name);
         bool setAscii(std::string ascii);
-        void speak(const std::string text) const;
+        virtual void speak(const std::string text);
         Toy &operator=(const Toy &rhs);
     private:
         std::string _name;
