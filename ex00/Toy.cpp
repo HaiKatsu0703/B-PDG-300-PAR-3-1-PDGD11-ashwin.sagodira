@@ -43,7 +43,7 @@ std::string Toy::getAscii() const
 {
     return this->_pic.getData();
 }
-int Toy::getType() const
+Toy::ToyType Toy::getType() const
 {
     return _type;
 }
