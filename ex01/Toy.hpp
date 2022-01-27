@@ -25,7 +25,7 @@ class Toy {
         ToyType getType() const;
         std::string getAscii() const;
         void setName(const std::string name);
-        bool setAscii(std::string &ascii);
+        bool setAscii(std::string ascii);
         Toy &operator=(const Toy &rhs);
     private:
         std::string _name;

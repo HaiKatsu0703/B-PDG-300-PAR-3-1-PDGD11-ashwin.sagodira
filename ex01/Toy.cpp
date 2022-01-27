@@ -35,7 +35,7 @@ void Toy::setName(std::string name)
     this->_name = name;
 }
 
-bool Toy::setAscii(std::string &ascii)
+bool Toy::setAscii(std::string ascii)
 {
     if (!(this->_pic.getPictureFromFile(ascii)))
         return false;
