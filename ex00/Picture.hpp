@@ -15,7 +15,7 @@ class Picture {
         Picture();
         ~Picture();
         bool getPictureFromFile (const std::string &file);
-        std::string getData();
+        std::string getData() const;
         Picture (const std::string &file);
     private:
         std::string data;

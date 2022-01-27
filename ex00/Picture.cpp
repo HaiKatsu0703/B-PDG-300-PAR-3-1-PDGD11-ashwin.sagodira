@@ -40,7 +40,7 @@ Picture::Picture (const std::string &file)
     this->getPictureFromFile(file);
 }
 
-std::string Picture::getData()
+std::string Picture::getData() const
 {
     return this->data;
 }
