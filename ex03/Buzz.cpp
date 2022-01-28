@@ -24,5 +24,5 @@ Buzz::~Buzz()
 
 void Buzz::speak(const std::string text)
 {
-    std::cout << "BUZZ" << ": " << this->getName() << '"' << text << '"' << std::endl;
+    std::cout << "BUZZ" << ": " << this->getName() << " " << '"' << text << '"' << std::endl;
 }

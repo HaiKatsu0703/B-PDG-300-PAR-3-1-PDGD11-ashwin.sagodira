@@ -25,5 +25,5 @@ Woody::~Woody()
 
 void Woody::speak(const std::string text)
 {
-    std::cout << "WOODY" << ": " << this->getName() << '"' << text << '"' << std::endl;
+    std::cout << "WOODY" << ": " << this->getName() << " " << '"' << text << '"' << std::endl;
 }
